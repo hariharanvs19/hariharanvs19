@@ -6,10 +6,10 @@ I'm currently pursuing my B.E. in Computer Science and Internet of Things.
 
 I enjoy learning new technologies and building projects that solve real-world problems. I'm particularly interested in software development, Java, web technologies and IoT.
 
-- 💻 Working with Java, C++, Python and React.
-- 🚀 Exploring Spring Boot, AWS, Docker and AIoT.
-- 🌱 Currently focusing on improving my coding and problem-solving skills.
-- 🔍 Always curious to learn something new and try out different ideas.
+- Working with Java, C++, Python and React.
+- Exploring Spring Boot, AWS, Docker and AIoT.
+- Currently focusing on improving my coding and problem-solving skills.
+- Always curious to learn something new and try out different ideas.
 
 ### Connect with me
 
