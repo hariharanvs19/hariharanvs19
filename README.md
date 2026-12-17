@@ -17,3 +17,16 @@ I enjoy learning new technologies and building projects that solve real-world pr
 - 💻 [LeetCode](https://leetcode.com/u/h_ariharan_vs/)
 - 📧 Email: hariharan26rmhss@gmail.com
 
+## 🛠️ Technologies I Work With
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,react,mysql,html,css,spring,aws&perline=4" />
+</p>
+
+### 🤖 AI & Machine Learning
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=ai&logoColor=white" />
+</p>
+
+
