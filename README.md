@@ -1,4 +1,4 @@
-# Hey there! I'm Hariharan V S 👋
+# Hey there! I'm Hariharan V S 
 
 ### Computer Science Student | Aspiring Software Engineer
 
