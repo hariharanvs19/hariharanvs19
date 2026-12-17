@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey there! I'm Hariharan V S 👋
 
-<!--
-**hariharanvs19/hariharanvs19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm currently pursuing my B.E. in Computer Science and Internet of Things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies and building projects that solve real-world problems. I'm particularly interested in software development, Java, web technologies and IoT.
+
+- 💻 Working with Java, C++, Python and React.
+- 🚀 Exploring Spring Boot, AWS, Docker and AIoT.
+- 🌱 Currently focusing on improving my coding and problem-solving skills.
+- 🔍 Always curious to learn something new and try out different ideas.
+
+### Connect with me
+
+- 🔗 [LinkedIn](https://linkedin.com/in/hariharan-v-s-868083326)
+- 💻 [LeetCode](https://leetcode.com/u/h_ariharan_vs/)
+- 📧 Email: hariharan26rmhss@gmail.com
+
